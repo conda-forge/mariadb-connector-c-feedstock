@@ -28,7 +28,6 @@ requirements:
     - krb5
     - libcurl
     - openssl
-    - pykerberos  # [not win]
 
 test:
   commands:
