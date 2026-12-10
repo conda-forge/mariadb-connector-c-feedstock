@@ -1,5 +1,5 @@
 {% set name = "mariadb-connector-c" %}
-{% set version = "3.4.11" %}
+{% set version = "3.4.12" %}
 
 package:
   name: {{ name|lower }}
@@ -7,10 +7,10 @@ package:
 
 source:
   url: https://github.com/mariadb-corporation/mariadb-connector-c/archive/v{{ version }}.tar.gz
-  sha256: 7cdb35c571dd0c187f806f569285829d31b4aba4feb93957a034b0b1e887e276
+  sha256: afcd5365edf3e50cf008bc83ad75e16f414229636560d963d5bbbe08a6bf5a65
 
 build:
-  number: 3
+  number: 0
 
 requirements:
   build:
@@ -28,7 +28,6 @@ requirements:
     - krb5
     - libcurl
     - openssl
-    - pykerberos  # [not win]
 
 test:
   commands:
